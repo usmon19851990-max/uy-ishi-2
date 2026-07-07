@@ -1,0 +1,10 @@
+{
+  "name": "quizarena",
+  "version": "1.0.0",
+  "description": "QuizArena - Interactive Multiplayer Quiz Platform",
+  "private": true,
+  "scripts": {
+    "dev": "npx serve . -l 3000 -s",
+    "start": "npx serve . -l 3000 -s"
+  }
+}
